@@ -1,4 +1,4 @@
--- Recovered Luau source by ZeroVector
+
 local v, tbl
 
 do
