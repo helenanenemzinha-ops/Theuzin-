@@ -3,7 +3,7 @@ local v, tbl
 
 do
     loadstring(game:HttpGet("https://raw.githubusercontent.com/scriptpastebin/Blox-Fruits/refs/heads/main/core.luau"))()
-    local lib = loadstring(game:HttpGet("https://raw.githubusercontent.com/helenanenemzinha-ops/Theuzin-/refs/heads/main/Fzr%20oq"))()
+    local lib = loadstring(game:HttpGet("https://raw.githubusercontent.com/bloxfruitsnokey/Redz/refs/heads/main/Garnet/ui.luau"))()
 
     v = lib:MakeWindow({
         Title = "Matheus7z hub: Blox Fruits",
